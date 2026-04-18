@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AXV4 Group | Kelajak Texnologiyalari Markazi</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="AXV4 Group - Premium darajadagi web dasturlash, UI/UX dizayn va sun'iy intellekt xizmatlari. Kelajak texnologiyalarini bugun yarating.">
+    <meta name="keywords" content="AXV4, Portfolio, Web Dasturlash, Dizayn, Uzbekiston, IT Jamoa, Sun'iy Intellekt">
+    <meta name="author" content="AXV4 Group">
+    
+    <!-- External Resources -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Favicon Placeholder -->
+    <link rel="icon" type="image/png" href="https://via.placeholder.com/32">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-logo orbitron">AXV4</div>
+        <div class="preloader-bar">
+            <div class="preloader-progress"></div>
+        </div>
+        <p style="margin-top: 20px; font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 2px;">Yuklanmoqda...</p>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="#" class="logo orbitron">AXV4 <span>GROUP</span></a>
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Bosh sahifa</a></li>
+                    <li><a href="#about">Biz haqimizda</a></li>
+                    <li><a href="#expertise">Xizmatlar</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#team">Jamoa</a></li>
+                    <li><a href="#contact">Bog'lanish</a></li>
+                </ul>
+                <div class="nav-btns">
+                    <a href="#contact" class="glow-btn">Loyiha boshlash</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-content" data-reveal>
+                    <span class="hero-badge">Innovatsiya va Sifat markazi</span>
+                    <h1 class="orbitron">Kelajak <br><span class="text-gradient">Texnologiyalarini</span> <br>Biz bilan yarating</h1>
+                    <p>AXV4 Group — bu yuqori texnologiyali yechimlar, zamonaviy dizayn va sun'iy intellekt integratsiyasi orqali biznesingizni yangi bosqichga olib chiquvchi innovatsion jamoa.</p>
+                    <div class="hero-btns">
+                        <a href="#portfolio" class="glow-btn">Portfolioni ko'rish</a>
+                        <a href="#about" style="display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 0.9rem;">
+                            Batafsil <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="blob"></div>
+                <!-- Abstract 3D-like CSS shapes could go here -->
+            </div>
+        </section>
+
+        <!-- About Section (Bento Grid) -->
+        <section class="about" id="about" style="padding: var(--section-padding);">
+            <div class="container">
+                <div class="section-title" data-reveal>
+                    <h2 class="orbitron">Biz haqimizda</h2>
+                    <div class="underline"></div>
+                    <p style="margin-top: 15px; color: var(--text-secondary);">Raqamli olamdagi sizning ishonchli hamkoringiz</p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="bento-item glass-card large" data-reveal>
+                        <i class="fas fa-rocket expertise-icon"></i>
+                        <h3 class="orbitron">Bizning Missiyamiz</h3>
+                        <p>Bizning maqsadimiz — eng murakkab g'oyalarni raqamli haqiqatga aylantirish va foydalanuvchilar uchun unutilmas tajriba yaratishdir. Har bir loyiha biz uchun yangi imkoniyat.</p>
+                    </div>
+                    <div class="bento-item glass-card tall" data-reveal>
+                        <span class="stat-number">150+</span>
+                        <h3 class="orbitron">Muvaffaqiyatli Loyihalar</h3>
+                        <p>5 yil davomida biz butun dunyo bo'ylab mijozlarimiz uchun eng yaxshi yechimlarni taqdim etib kelmoqdamiz.</p>
+                        <div class="tags">
+                            <span class="tag">Web</span>
+                            <span class="tag">App</span>
+                            <span class="tag">AI</span>
+                        </div>
+                    </div>
+                    <div class="bento-item glass-card" data-reveal>
+                        <h3 class="orbitron">Professional Jamoa</h3>
+                        <p>Har bir sohada o'z ishining ustalari yig'ilgan jamoa.</p>
+                    </div>
+                    <div class="bento-item glass-card" data-reveal>
+                        <h3 class="orbitron">Tezkor Yordam</h3>
+                        <p>24/7 rejimida texnik ko'mak va maslahatlar.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Expertise Section -->
+        <section class="expertise" id="expertise">
+            <div class="container">
+                <div class="section-title" data-reveal>
+                    <h2 class="orbitron">Bizning Tajribamiz</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="expertise-grid">
+                    <!-- Web Development -->
+                    <div class="expertise-card glass-card" data-reveal>
+                        <i class="fas fa-code expertise-icon"></i>
+                        <h3 class="orbitron">Web Dasturlash</h3>
+                        <p>Murakkab korporativ saytlar, e-commerce platformalar va web ilovalar yaratish.</p>
+                    </div>
+                    <!-- UI/UX Design -->
+                    <div class="expertise-card glass-card" data-reveal>
+                        <i class="fas fa-bezier-curve expertise-icon"></i>
+                        <h3 class="orbitron">UI/UX Dizayn</h3>
+                        <p>Foydalanuvchilarga qulay, zamonaviy va estetik jihatdan mukammal interfeyslar yaratish.</p>
+                    </div>
+                    <!-- AI Solutions -->
+                    <div class="expertise-card glass-card" data-reveal>
+                        <i class="fas fa-brain expertise-icon"></i>
+                        <h3 class="orbitron">AI & Automation</h3>
+                        <p>Sun'iy intellekt va neyrotarmoqlar yordamida biznes jarayonlarini avtomatlashtirish.</p>
+                    </div>
+                    <!-- Mobile Apps -->
+                    <div class="expertise-card glass-card" data-reveal>
+                        <i class="fas fa-mobile-screen expertise-icon"></i>
+                        <h3 class="orbitron">Mobil Ilovalar</h3>
+                        <p>iOS va Android platformalari uchun yuqori sifatli mobil dasturlar ishlab chiqish.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="portfolio" id="portfolio">
+            <div class="container">
+                <div class="section-title" data-reveal>
+                    <h2 class="orbitron">Bizning Ishlarimiz</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="portfolio-filters" data-reveal>
+                    <button class="filter-btn active" data-filter="all">Barchasi</button>
+                    <button class="filter-btn" data-filter="web">Web</button>
+                    <button class="filter-btn" data-filter="design">Dizayn</button>
+                    <button class="filter-btn" data-filter="ai">AI</button>
+                </div>
+
+                    <!-- Project 5 -->
+                    <div class="portfolio-item glass-card" data-reveal data-category="web">
+                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=800" alt="Loyiha 5" class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <h3 class="orbitron">Marketing Dashboard</h3>
+                            <p>Tahliliy marketing tizimi</p>
+                            <a href="#" class="glow-btn" style="margin-top: 20px;">Ko'rish</a>
+                        </div>
+                    </div>
+                    <!-- Project 6 -->
+                    <div class="portfolio-item glass-card" data-reveal data-category="ai">
+                        <img src="https://images.unsplash.com/photo-1555255707-c07966088b7b?auto=format&fit=crop&q=80&w=800" alt="Loyiha 6" class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <h3 class="orbitron">AI Image Generator</h3>
+                            <p>Neyrotarmoq asosidagi vizualizatsiya</p>
+                            <a href="#" class="glow-btn" style="margin-top: 20px;">Ko'rish</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stats Section -->
+                <div class="stats-grid" style="margin-top: 80px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;">
+                    <div class="stat-card glass-card" data-reveal style="padding: 40px; text-align: center;">
+                        <span class="stat-number">150+</span>
+                        <p class="orbitron" style="font-size: 0.7rem;">Mijozlar</p>
+                    </div>
+                    <div class="stat-card glass-card" data-reveal style="padding: 40px; text-align: center;">
+                        <span class="stat-number">20+</span>
+                        <p class="orbitron" style="font-size: 0.7rem;">Mutaxassislar</p>
+                    </div>
+                    <div class="stat-card glass-card" data-reveal style="padding: 40px; text-align: center;">
+                        <span class="stat-number">500+</span>
+                        <p class="orbitron" style="font-size: 0.7rem;">Yakunlangan Loyihalar</p>
+                    </div>
+                    <div class="stat-card glass-card" data-reveal style="padding: 40px; text-align: center;">
+                        <span class="stat-number">5Y+</span>
+                        <p class="orbitron" style="font-size: 0.7rem;">Tajriba</p>
+                    </div>
+                </div>
+
+                <!-- Clients Grid -->
+                <div class="clients-grid" style="margin-top: 80px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px; opacity: 0.5;">
+                    <div class="client-logo glass-card" style="height: 100px; display: flex; justify-content: center; align-items: center; font-family: 'Orbitron';">LOGO 1</div>
+                    <div class="client-logo glass-card" style="height: 100px; display: flex; justify-content: center; align-items: center; font-family: 'Orbitron';">LOGO 2</div>
+                    <div class="client-logo glass-card" style="height: 100px; display: flex; justify-content: center; align-items: center; font-family: 'Orbitron';">LOGO 3</div>
+                    <div class="client-logo glass-card" style="height: 100px; display: flex; justify-content: center; align-items: center; font-family: 'Orbitron';">LOGO 4</div>
+                    <div class="client-logo glass-card" style="height: 100px; display: flex; justify-content: center; align-items: center; font-family: 'Orbitron';">LOGO 5</div>
+                    <div class="client-logo glass-card" style="height: 100px; display: flex; justify-content: center; align-items: center; font-family: 'Orbitron';">LOGO 6</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section class="process" id="process" style="padding: var(--section-padding); background: var(--bg-secondary);">
+            <div class="container">
+                <div class="section-title" data-reveal>
+                    <h2 class="orbitron">Ishlash Jarayonimiz</h2>
+                    <div class="underline"></div>
+                    <p style="margin-top: 15px; color: var(--text-secondary);">G'oyadan tayyor mahsulotgacha bo'lgan yo'l</p>
+                </div>
+
+                <div class="process-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+                    <div class="process-step glass-card" data-reveal style="padding: 40px; text-align: center; position: relative;">
+                        <span style="font-size: 4rem; position: absolute; top: -20px; right: 20px; opacity: 0.1; font-weight: 900;" class="orbitron">01</span>
+                        <i class="fas fa-comments expertise-icon"></i>
+                        <h3 class="orbitron">Konsultatsiya</h3>
+                        <p>Mijoz talablarini chuqur o'rganish va loyiha strategiyasini belgilash.</p>
+                    </div>
+                    <div class="process-step glass-card" data-reveal style="padding: 40px; text-align: center; position: relative;">
+                        <span style="font-size: 4rem; position: absolute; top: -20px; right: 20px; opacity: 0.1; font-weight: 900;" class="orbitron">02</span>
+                        <i class="fas fa-pen-nib expertise-icon"></i>
+                        <h3 class="orbitron">Dizayn</h3>
+                        <p>Zamonaviy va foydalanuvchiga qulay interfeys prototiplarini yaratish.</p>
+                    </div>
+                    <div class="process-step glass-card" data-reveal style="padding: 40px; text-align: center; position: relative;">
+                        <span style="font-size: 4rem; position: absolute; top: -20px; right: 20px; opacity: 0.1; font-weight: 900;" class="orbitron">03</span>
+                        <i class="fas fa-laptop-code expertise-icon"></i>
+                        <h3 class="orbitron">Dasturlash</h3>
+                        <p>Eng so'nggi texnologiyalar yordamida loyihani kodlash va realizatsiya qilish.</p>
+                    </div>
+                    <div class="process-step glass-card" data-reveal style="padding: 40px; text-align: center; position: relative;">
+                        <span style="font-size: 4rem; position: absolute; top: -20px; right: 20px; opacity: 0.1; font-weight: 900;" class="orbitron">04</span>
+                        <i class="fas fa-check-double expertise-icon"></i>
+                        <h3 class="orbitron">Testlash va Launch</h3>
+                        <p>Sifatni nazorat qilish va loyihani dunyoga taqdim etish.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials" id="testimonials" style="padding: var(--section-padding);">
+            <div class="container">
+                <div class="section-title" data-reveal>
+                    <h2 class="orbitron">Mijozlarimiz Fikri</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="testimonials-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                    <div class="testimonial-card glass-card" data-reveal style="padding: 30px;">
+                        <div style="display: flex; gap: 5px; color: gold; margin-bottom: 15px;">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p style="font-style: italic; margin-bottom: 20px;">"AXV4 Group jamoasi bizning murakkab g'oyamizni kutganimizdan ham a'lo darajada amalga oshirib berdi. Professionalizm va tezkorlik joyida!"</p>
+                        <div style="display: flex; align-items: center; gap: 15px;">
+                            <div style="width: 50px; height: 50px; border-radius: 50%; background: #333;"></div>
+                            <div>
+                                <h4 style="margin: 0;">Jasur Vahobov</h4>
+                                <p style="margin: 0; font-size: 0.8rem; color: var(--text-muted);">Innovate Software CEO</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glass-card" data-reveal style="padding: 30px;">
+                        <div style="display: flex; gap: 5px; color: gold; margin-bottom: 15px;">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p style="font-style: italic; margin-bottom: 20px;">"Dizayn borasida ularga teng keladigani yo'q. Bizning yangi platformamiz foydalanuvchilarga juda manzur bo'ldi. Rahmat!"</p>
+                        <div style="display: flex; align-items: center; gap: 15px;">
+                            <div style="width: 50px; height: 50px; border-radius: 50%; background: #333;"></div>
+                            <div>
+                                <h4 style="margin: 0;">Malika Ergasheva</h4>
+                                <p style="margin: 0; font-size: 0.8rem; color: var(--text-muted);">Smart Design Studio</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq" id="faq" style="padding: var(--section-padding); background: var(--bg-secondary);">
+            <div class="container">
+                <div class="section-title" data-reveal>
+                    <h2 class="orbitron">Ko'p so'raladigan savollar</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="faq-list" style="max-width: 800px; margin: 0 auto;">
+                    <div class="faq-item glass-card" data-reveal style="margin-bottom: 15px; overflow: hidden;">
+                        <div style="padding: 20px; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
+                            <h4 style="margin: 0;">Loyiha narxi qanday belgilanadi?</h4>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div style="padding: 0 20px 20px; color: var(--text-secondary); display: none;">
+                            Har bir loyiha uning murakkabligi, muddatlari va zarur bo'lgan funksiyalar asosida individual hisoblanadi.
+                        </div>
+                    </div>
+                    <div class="faq-item glass-card" data-reveal style="margin-bottom: 15px; overflow: hidden;">
+                        <div style="padding: 20px; cursor: pointer; display: flex; justify-content: space-between; align-items: center;">
+                            <h4 style="margin: 0;">Loyihani tayyorlash muddati qancha?</h4>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div style="padding: 0 20px 20px; color: var(--text-secondary); display: none;">
+                            O'rtacha loyihalar 2 haftadan 2 oygacha vaqt olishi mumkin. Aniq muddat texnik topshiriqdan so'ng belgilanadi.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section class="team" id="team">
+            <div class="container">
+                <div class="section-title" data-reveal>
+                    <h2 class="orbitron">Bizning Jamoa</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="team-grid">
+                    <!-- Member 1 -->
+                    <div class="team-card glass-card" data-reveal>
+                        <div class="team-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=400" alt="Team 1">
+                        </div>
+                        <h3 class="orbitron">Azizbek</h3>
+                        <p class="text-gradient">CEO & Founder</p>
+                        <div class="social-links" style="margin-top: 15px; display: flex; justify-content: center; gap: 15px;">
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <!-- Member 2 -->
+                    <div class="team-card glass-card" data-reveal>
+                        <div class="team-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=400" alt="Team 2">
+                        </div>
+                        <h3 class="orbitron">Shaxzod</h3>
+                        <p class="text-gradient">Senior Developer</p>
+                        <div class="social-links" style="margin-top: 15px; display: flex; justify-content: center; gap: 15px;">
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <!-- Member 3 -->
+                    <div class="team-card glass-card" data-reveal>
+                        <div class="team-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=400" alt="Team 3">
+                        </div>
+                        <h3 class="orbitron">Laylo</h3>
+                        <p class="text-gradient">UI/UX Designer</p>
+                        <div class="social-links" style="margin-top: 15px; display: flex; justify-content: center; gap: 15px;">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-behance"></i></a>
+                        </div>
+                    </div>
+                    <!-- Member 4 -->
+                    <div class="team-card glass-card" data-reveal>
+                        <div class="team-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=400" alt="Team 4">
+                        </div>
+                        <h3 class="orbitron">Jasur</h3>
+                        <p class="text-gradient">Backend Engineer</p>
+                        <div class="social-links" style="margin-top: 15px; display: flex; justify-content: center; gap: 15px;">
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <!-- Member 5 -->
+                    <div class="team-card glass-card" data-reveal>
+                        <div class="team-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=400" alt="Team 5">
+                        </div>
+                        <h3 class="orbitron">Nigina</h3>
+                        <p class="text-gradient">Project Manager</p>
+                        <div class="social-links" style="margin-top: 15px; display: flex; justify-content: center; gap: 15px;">
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <!-- Member 6 -->
+                    <div class="team-card glass-card" data-reveal>
+                        <div class="team-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=400" alt="Team 6">
+                        </div>
+                        <h3 class="orbitron">Bekzod</h3>
+                        <p class="text-gradient">Mobile Developer</p>
+                        <div class="social-links" style="margin-top: 15px; display: flex; justify-content: center; gap: 15px;">
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                            <a href="#"><i class="fab fa-android"></i></a>
+                        </div>
+                    </div>
+                    <!-- Member 7 -->
+                    <div class="team-card glass-card" data-reveal>
+                        <div class="team-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=400" alt="Team 7">
+                        </div>
+                        <h3 class="orbitron">Madina</h3>
+                        <p class="text-gradient">AI Specialist</p>
+                        <div class="social-links" style="margin-top: 15px; display: flex; justify-content: center; gap: 15px;">
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                            <a href="#"><i class="fab fa-python"></i></a>
+                        </div>
+                    </div>
+                    <!-- Member 8 -->
+                    <div class="team-card glass-card" data-reveal>
+                        <div class="team-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&q=80&w=400" alt="Team 8">
+                        </div>
+                        <h3 class="orbitron">Farrux</h3>
+                        <p class="text-gradient">QA Engineer</p>
+                        <div class="social-links" style="margin-top: 15px; display: flex; justify-content: center; gap: 15px;">
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                            <a href="#"><i class="fas fa-vial"></i></a>
+                        </div>
+                    </div>
+                    <!-- Member 9 -->
+                    <div class="team-card glass-card" data-reveal>
+                        <div class="team-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=400" alt="Team 9">
+                        </div>
+                        <h3 class="orbitron">Umrbek</h3>
+                        <p class="text-gradient">Frontend Developer</p>
+                        <div class="social-links" style="margin-top: 15px; display: flex; justify-content: center; gap: 15px;">
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                            <a href="#"><i class="fab fa-react"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section class="pricing" id="pricing" style="padding: var(--section-padding); background: var(--bg-secondary);">
+            <div class="container">
+                <div class="section-title" data-reveal>
+                    <h2 class="orbitron">Xizmatlar Narxi</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="pricing-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                    <!-- Starter Plan -->
+                    <div class="pricing-card glass-card" data-reveal style="padding: 40px; text-align: center;">
+                        <h3 class="orbitron">Starter</h3>
+                        <div style="font-size: 2.5rem; font-weight: 800; margin: 20px 0;" class="text-gradient">$500+</div>
+                        <ul style="margin-bottom: 30px; text-align: left; color: var(--text-secondary);">
+                            <li><i class="fas fa-check" style="color: var(--accent-primary); margin-right: 10px;"></i> Landing Page yaratish</li>
+                            <li><i class="fas fa-check" style="color: var(--accent-primary); margin-right: 10px;"></i> UI/UX Dizayn</li>
+                            <li><i class="fas fa-check" style="color: var(--accent-primary); margin-right: 10px;"></i> Adaptiv dizayn (Mobile)</li>
+                            <li><i class="fas fa-check" style="color: var(--accent-primary); margin-right: 10px;"></i> 1 oylik texnik ko'mak</li>
+                        </ul>
+                        <a href="#contact" class="glow-btn">Tanlash</a>
+                    </div>
+                    <!-- Pro Plan -->
+                    <div class="pricing-card glass-card border-glow" data-reveal style="padding: 40px; text-align: center; border: 1px solid var(--accent-primary);">
+                        <div style="position: absolute; top: -15px; left: 50%; transform: translateX(-50%); background: var(--gradient-primary); padding: 5px 15px; border-radius: 20px; font-size: 0.7rem;" class="orbitron">Ommabop</div>
+                        <h3 class="orbitron">Professional</h3>
+                        <div style="font-size: 2.5rem; font-weight: 800; margin: 20px 0;" class="text-gradient">$1500+</div>
+                        <ul style="margin-bottom: 30px; text-align: left; color: var(--text-secondary);">
+                            <li><i class="fas fa-check" style="color: var(--accent-primary); margin-right: 10px;"></i> Murakkab Web Ilova</li>
+                            <li><i class="fas fa-check" style="color: var(--accent-primary); margin-right: 10px;"></i> Admin Panel integratsiyasi</li>
+                            <li><i class="fas fa-check" style="color: var(--accent-primary); margin-right: 10px;"></i> SEO optimizatsiya</li>
+                            <li><i class="fas fa-check" style="color: var(--accent-primary); margin-right: 10px;"></i> 3 oylik texnik ko'mak</li>
+                        </ul>
+                        <a href="#contact" class="glow-btn">Tanlash</a>
+                    </div>
+                    <!-- Enterprise Plan -->
+                    <div class="pricing-card glass-card" data-reveal style="padding: 40px; text-align: center;">
+                        <h3 class="orbitron">Enterprise</h3>
+                        <div style="font-size: 2.5rem; font-weight: 800; margin: 20px 0;" class="text-gradient">Custom</div>
+                        <ul style="margin-bottom: 30px; text-align: left; color: var(--text-secondary);">
+                            <li><i class="fas fa-check" style="color: var(--accent-primary); margin-right: 10px;"></i> AI & Automation yechimlar</li>
+                            <li><i class="fas fa-check" style="color: var(--accent-primary); margin-right: 10px;"></i> Cloud Infrastructure</li>
+                            <li><i class="fas fa-check" style="color: var(--accent-primary); margin-right: 10px;"></i> Cheksiz texnik ko'mak</li>
+                            <li><i class="fas fa-check" style="color: var(--accent-primary); margin-right: 10px;"></i> Maxfiylik va Xavfsizlik</li>
+                        </ul>
+                        <a href="#contact" class="glow-btn">Maslahat olish</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Join Us Section -->
+        <section class="join-us" style="padding: var(--section-padding); position: relative; overflow: hidden;">
+            <div class="container glass-card" data-reveal style="padding: 80px; text-align: center;">
+                <h2 class="orbitron">Bizga Qo'shiling</h2>
+                <p style="max-width: 600px; margin: 20px auto 40px;">Siz ham AXV4 Group jamoasining bir qismi bo'lishni xohlaysizmi? Biz doimo iqtidorli yoshlarni qidiramiz.</p>
+                <a href="#" class="glow-btn">Vakansiyalarni ko'rish</a>
+            </div>
+            <div class="blob" style="top: 0; left: 0; width: 300px; height: 300px; opacity: 0.1;"></div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="section-title" data-reveal>
+                    <h2 class="orbitron">Bog'lanish</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="contact-wrapper">
+                    <div class="contact-info" data-reveal>
+                        <h3 class="orbitron">G'oyangiz bormi? <br> Uni birgalikda amalga oshiramiz!</h3>
+                        <p style="margin-bottom: 30px; color: var(--text-secondary);">Biz bilan bog'laning va loyihangizni yangi bosqichga olib chiqing.</p>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-location-dot"></i>
+                            <div>
+                                <p style="font-weight: 600;">Manzil:</p>
+                                <p class="text-secondary">Toshkent shahri, IT Park</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <p style="font-weight: 600;">Telefon:</p>
+                                <p class="text-secondary">+998 90 123 45 67</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <p style="font-weight: 600;">Email:</p>
+                                <p class="text-secondary">info@axv4.uz</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="contact-form glass-card" data-reveal>
+                        <div class="form-group">
+                            <label for="name">Ismingiz</label>
+                            <input type="text" id="name" placeholder="Ismingizni kiriting" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email manzilingiz</label>
+                            <input type="email" id="email" placeholder="email@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="msg">Xabaringiz</label>
+                            <textarea id="msg" rows="5" placeholder="Loyihangiz haqida yozing..."></textarea>
+                        </div>
+                        <button type="submit" class="glow-btn" style="width: 100%;">Xabarni yuborish</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo orbitron" style="font-size: 2rem; margin-bottom: 20px;">AXV4 <span>GROUP</span></div>
+            <div class="footer-socials">
+                <a href="#" class="social-icon"><i class="fab fa-telegram-f"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+            </div>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">&copy; 2025 AXV4 Group. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
